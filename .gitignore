@@ -1,0 +1,63 @@
+# Python bytecode and build output
+__pycache__/
+*.py[cod]
+*.so
+build/
+dist/
+*.egg-info/
+*.egg
+.eggs/
+
+# Local environments and credentials
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.env
+.env.*
+!.env.example
+
+# Test reports and generated GitHub Pages checkout
+/reports/
+/allure-results/
+/allure-report/
+/gh-pages/
+htmlcov/
+junit/
+.coverage
+.coverage.*
+coverage.xml
+nosetests.xml
+*.cover
+*.py,cover
+pytestdebug.log
+
+# Tool caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.hypothesis/
+.tox/
+.nox/
+.cache/
+.uv-cache/
+node_modules/
+
+# Editor and operating system files
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Logs and temporary files
+logs/
+*.log
+*.log.*
+*.tmp
+*.swp
+*~
