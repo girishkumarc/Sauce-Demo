@@ -1,6 +1,6 @@
 # Pytest Web & API Testing Framework
 
-[![Python CI Tests](https://github.com/yashwant-das/qa-py-selenium-requests/actions/workflows/ci.yml/badge.svg)](https://github.com/yashwant-das/qa-py-selenium-requests/actions/workflows/ci.yml)
+[![Python CI Tests](https://github.com/girishkumarc/Sauce-Demo/actions/workflows/ci.yml/badge.svg)](https://github.com/girishkumarc/Sauce-Demo/actions/workflows/ci.yml)
 [![Python](https://img.shields.io/badge/python-3.11%2B-blue.svg)](https://www.python.org/)
 [![License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 
@@ -29,7 +29,7 @@ supports the current test and development toolchain. Selenium Manager handles dr
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/yashwant-das/qa-py-selenium-requests.git
+   git clone https://github.com/girishkumarc/Sauce-Demo
    cd qa-py-selenium-requests
    ```
 
@@ -182,7 +182,7 @@ Only that publishing job has repository write permission, and publishing jobs ru
 It runs on pushes to `main`, including failed test runs with available Python 3.15 results.
 Pull requests upload results without publishing.
 
-Published reports are available on [GitHub Pages](https://yashwant-das.github.io/qa-py-selenium-requests/)
+Published reports are available on [GitHub Pages](https://github.com/girishkumarc/Sauce-Demo)
 when Pages is configured to serve the `gh-pages` branch.
 
 ## Project Structure

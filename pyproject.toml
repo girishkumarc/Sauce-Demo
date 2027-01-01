@@ -2,9 +2,7 @@
 name = "qa-py-selenium-requests"
 version = "1.0.0"
 description = "A pytest-based testing framework for web UI and API testing"
-authors = [{name = "yashwant-das"}]
-license = "MIT"
-license-files = ["LICENSE"]
+authors = [{name = "Girish Kumar"}]
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
