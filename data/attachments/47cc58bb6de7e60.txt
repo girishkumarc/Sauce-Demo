@@ -1,6 +1,0 @@
-2027-01-01 05:30:19,548 - src.api_clients.booking_service - INFO - Creating booking with data: Paul (booking_service.py:20)
-2027-01-01 05:30:19,548 - src.base.api_base - INFO - API Request: POST https://restful-booker.herokuapp.com/booking (api_base.py:80)
-2027-01-01 05:30:19,626 - src.base.api_base - INFO - API Response: 200 for POST https://restful-booker.herokuapp.com/booking (api_base.py:92)
-2027-01-01 05:30:19,631 - src.api_clients.booking_service - INFO - Deleting booking ID: 4837 (booking_service.py:43)
-2027-01-01 05:30:19,631 - src.base.api_base - INFO - API Request: DELETE https://restful-booker.herokuapp.com/booking/4837 (api_base.py:80)
-2027-01-01 05:30:19,708 - src.base.api_base - INFO - API Response: 201 for DELETE https://restful-booker.herokuapp.com/booking/4837 (api_base.py:92)
