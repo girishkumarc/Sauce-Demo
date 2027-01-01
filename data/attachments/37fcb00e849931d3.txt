@@ -1,0 +1,2 @@
+2027-01-01 05:11:53,464 - src.base.api_base - INFO - Attempting API authentication to https://example.invalid/auth (api_base.py:35)
+2027-01-01 05:11:53,465 - src.base.api_base - ERROR - API Authentication request failed: server unavailable (api_base.py:48)
