@@ -1,0 +1,4 @@
+2027-01-02 11:09:17,132 - conftest - INFO - Allure environment properties written to reports/allure-results/environment.properties (conftest.py:106)
+2027-01-02 11:09:17,134 - src.api_clients.booking_service - INFO - Performing health check (ping) (booking_service.py:48)
+2027-01-02 11:09:17,134 - src.base.api_base - INFO - API Request: GET https://restful-booker.herokuapp.com/ping (api_base.py:80)
+2027-01-02 11:09:17,248 - src.base.api_base - INFO - API Response: 201 for GET https://restful-booker.herokuapp.com/ping (api_base.py:92)
