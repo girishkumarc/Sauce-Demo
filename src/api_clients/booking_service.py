@@ -22,7 +22,7 @@ class BookingService(APIBase):
         return self.post(self.booking_endpoint, json=booking_data, requires_auth=False)
 
     def get_booking_ids(self, filter_params: dict = None) -> Response:
-        logger.info(f"Requesting all booking IDs with params: {filter_params}")
+        logger.info(f"Request all booking IDs with params: {filter_params}")
         return self.get(self.booking_endpoint, params=filter_params, requires_auth=False)
 
     def get_booking_details(self, booking_id: int) -> Response:
